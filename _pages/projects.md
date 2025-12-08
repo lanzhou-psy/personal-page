@@ -29,7 +29,7 @@ My first research line aims to answer **what aspects or features** of brain stru
 
 ### 2. Gene and Environment Interplay on Mental Health
 
-My second research line aims to answer how genetic predispositions interact with environmental exposures to influence mental health trajectories. By integrating genomic, environmental, and psychosocial data, I investigate how polygenic profiles moderate or mediate the impact of stress, trauma, and social context on mental health outcomes.
+My second research line aims to answer how genetic predispositions interact with environmental exposures to influence mental health trajectories. By integrating genomic, environmental, and psychosocial data, I investigate how polygenic profiles moderate the impact of stress, trauma, and social context on mental health outcomes.
 
  - **Zhou, L.**, Ku, B., Cai, T., Ip, K. Can neighborhood opportunity buffer the impact of family adversity and genetic risk on psychotic-like experiences in youth? (In Preparation)
  - **Zhou, L.**, Jankovic, M., Guloksuz, S., Allot, K., Begemann, M., Bakker, R., Sommer, I. E. Inter-relationships among childhood adversity, psychopathology, and polygenic scores in first-episode psychosis (In Preparation)
