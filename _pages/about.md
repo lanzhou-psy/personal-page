@@ -7,12 +7,16 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 0.7;">I am a PhD student in Sommer's lab at the **Department of Biomedical Science and Department of Psychiatry, University Medical Center of Groningen**, starting in 2022.</span><br>
+<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 0.7;">I am a Postdoc researcher at the **research school of behavioural and cognitive neuroscience, University of Groningen**</span><br>
 ### Education Background:
+<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2022-2026, PhD from University Medical Center of Groningen, the Netherlands. </span><br>
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2018-2021, MSc from East China Normal University, Shanghai New York University Brain and Cognitive Science Joint Institute. </span><br>
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2013-2017, BSc from Shanghai Jiao Tong University</span><br>
 
-<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">Currently, I am involved in an exciting national-wide clinical trial [HAMLETT STUDY](https://trialsjournal.biomedcentral.com/articles/10.1186/s13063-019-3822-5) in the Netherlands. My PhD research revolves around ***understanding the influence of childhood adversities on the clinical course, cognition, and brain development of individuals with schizophrenia***, mainly supervised by Prof. Dr. [Iris Sommer](https://scholar.google.ca/citations?user=CVy4SaUAAAAJ&hl=en) and Dr. Marieke Begemann. I am applying machine learning, neuroimaging, genectics, and gragh-based network analysis in my research. I am also collaborating on large neuroimaging datasets, like [ENIGMA](https://enigma.ini.usc.edu/), [ABCD](https://abcdstudy.org/) and ZIB. </span><br>
+
+<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;"> During my postdoctoral research, I am involved in a large European precision psychiatry project aimed at investigating how different types of biomarkers (e.g., genetic, blood-based, neuroimaging, digital, and cognitive biomarkers) are associated with distinct clinical contexts of use, including disease progression, treatment response, and risk prediction. </span><br>
+
+<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">During my PhD, I was involved in an exciting national-wide clinical trial [HAMLETT STUDY](https://trialsjournal.biomedcentral.com/articles/10.1186/s13063-019-3822-5) in the Netherlands. My PhD research revolves around ***understanding the influence of childhood adversities on the clinical course, cognition, and brain development of individuals with schizophrenia***, mainly supervised by Prof. Dr. [Iris Sommer](https://scholar.google.ca/citations?user=CVy4SaUAAAAJ&hl=en) and Dr. Marieke Begemann. I am applying machine learning, neuroimaging, genectics, and gragh-based network analysis in my research. I am also collaborating on large neuroimaging datasets, like [ENIGMA](https://enigma.ini.usc.edu/), [ABCD](https://abcdstudy.org/) and ZIB. </span><br>
 
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 0.7;">**Research Keywords: Childhood Adversities, Sczhizophrenia, Developmental Psychopathology, Neuroimaging, Network Neuroscience, Machine Learning**</span><br>
 
