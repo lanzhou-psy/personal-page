@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 ### Painting and art
-<font size="3">I love paiting, espeically oil painting and digital painting. My artworks on human brain have been exihited at OHBM conference in Seoul 2024 and Brisban 2025. My artwork <a href="(https://www.instagram.com/p/DFZ9raDovtf/)" target="_blank">
+<font size="3">I love paiting, espeically oil painting and digital painting. My artworks on human brain have been exhibited at OHBM conference in Seoul 2024 and Brisban 2025. My artwork <a href="(https://www.instagram.com/p/DFZ9raDovtf/)">
  "Sphere Mirror"</a> was selected as the winner of Brain Art Competition in 2024. </font>
 
 
