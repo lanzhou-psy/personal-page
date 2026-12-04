@@ -9,20 +9,20 @@ redirect_from:
 
 ##### Record my progress step by step
 
-##### * 2026.10 I attend ECNP conference in Munich, Germany. I presented our work on biomarker mapping in precision psychiatry and shared the progress within exprimental medicine network.&#128515; &#127881
+##### * 2026.10 I attend ECNP conference in Munich, Germany. I presented our work on biomarker mapping in precision psychiatry, and shared the progress within exprimental medicine network.&#128515; &#127881;
 
-##### * 2026.06 I attend OHBM 2026 in Bordeaux, France. I meet many collaborators from ENIGMA consortium.
+##### * 2026.06 I attend OHBM 2026 in Bordeaux, France. I meet many collaborators from ENIGMA consortium. &#127881;
 
  
-##### * 2026.05.20 I made my PhD defence!!! I became a doctor.\hat{x} \hat{x} &#127891; I am happy but nothing too special for me, to be honest. Curiosity is my passion and my reward.&#128515; &#127881
+##### * 2026.05.20 I made my PhD defence!!! I became a doctor. &#127891; I am happy but nothing too special for me, to be honest. Curiosity is my passion and my reward.&#128515; &#127881; &#127881;
 
-##### * 2026.05  I gave a talk on childhood trauma in psychosis at the HAMLETT–Ophilia symposium, presenting the key findings from my PhD research. The audience showed great interest, asked many questions, and even requested copies of my slides. It was a great honour to share my research with patients and psychiatrist.&#128515; &#127881
+##### * 2026.05  I gave a talk on childhood trauma in psychosis at the HAMLETT–Ophilia symposium, presenting the key findings from my PhD research. The audience showed great interest, asked many questions, and even requested copies of my slides. It was a great honour to share my research with patients and psychiatrist.&#128515; &#127881; &#127881;
 
-##### * 2026.04 I start my new position as a posdtoc in a different department.
+##### * 2026.04 I start my new position as a posdtoc in a different department. &#127881;
 
-##### *  2026.03 I attend SIRS 2026 in Florence, Italy, where I present my work on childhood adversity profiles in the first-episode psychosis. I was very excited to meet many of my collaborators here again.
+##### *  2026.03 I attend SIRS 2026 in Florence, Italy, where I present my work on childhood adversity profiles in the first-episode psychosis. I was very excited to meet many of my collaborators here again. &#127881;
 
-##### * 2026.01 My PhD contract ends, and I submit my thesis book. I am super proud that I write very good discussion and future directions &#128515; &#127881
+##### * 2026.01 My PhD contract ends, and I submit my thesis book. I am super proud that I write very good discussion and future directions &#128515; &#127881;
 
 ##### * 2025.12 I was awarded the ENLIGHT small research grant, which supported me to visit researchers at Bilbao university in Spain.
 
