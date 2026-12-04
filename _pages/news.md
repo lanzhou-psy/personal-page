@@ -14,7 +14,7 @@ redirect_from:
 ##### * 2026.06 I attend OHBM 2026 in Bordeaux, France. I meet many collaborators from ENIGMA consortium. &#127881;
 
  
-##### * 2026.05.20 I made my PhD defence!!! I became a doctor. &#127891; I am happy but nothing too special for me, to be honest. Curiosity is my passion and my reward.&#128515; &#127881; &#127881;
+##### * 2026.05.20 I made my PhD defence!!! I became a doctor. &#127891; I am happy but nothing too special for me, to be honest. Curiosity is my passion and my reward. &#127881; &#127881;
 
 ##### * 2026.05  I gave a talk on childhood trauma in psychosis at the HAMLETT–Ophilia symposium, presenting the key findings from my PhD research. The audience showed great interest, asked many questions, and even requested copies of my slides. It was a great honour to share my research with patients and psychiatrist.&#128515; &#127881; &#127881;
 
