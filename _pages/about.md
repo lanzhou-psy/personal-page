@@ -9,7 +9,7 @@ redirect_from:
 ---
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 0.7;">I am a Postdoc researcher at the **research school of behavioural and cognitive neuroscience, University of Groningen**</span><br>
 ### Education Background:
-<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2022-2026, PhD from University Medical Center of Groningen, the Netherlands. </span><br>
+<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2022-2026, PhD from University Medical Center of Groningen, University of Groningen, the Netherlands. </span><br>
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2018-2021, MSc from East China Normal University, Shanghai New York University Brain and Cognitive Science Joint Institute. </span><br>
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2013-2017, BSc from Shanghai Jiao Tong University</span><br>
 
