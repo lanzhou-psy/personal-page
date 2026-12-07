@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 0.7;">I am a Postdoc researcher at the **research school of behavioural and cognitive neuroscience, University of Groningen**</span><br>
+<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 0.7;">I am a Postdoc at the **research school of behavioural and cognitive neuroscience, University of Groningen**</span><br>
 ### Education Background:
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2022-2026, PhD from University Medical Center of Groningen, University of Groningen, the Netherlands. </span><br>
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">* 2018-2021, MSc from East China Normal University, Shanghai New York University Brain and Cognitive Science Joint Institute. </span><br>
@@ -18,7 +18,7 @@ redirect_from:
 
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">During my PhD research, I was involved in an exciting national-wide clinical trial [HAMLETT STUDY](https://trialsjournal.biomedcentral.com/articles/10.1186/s13063-019-3822-5) in the Netherlands. My PhD research revolves around ***understanding the influence of childhood adversities on the clinical course, cognition, and brain development of individuals with schizophrenia***, mainly supervised by Prof. Dr. [Iris Sommer](https://scholar.google.ca/citations?user=CVy4SaUAAAAJ&hl=en) and Dr. Marieke Begemann. I am applying machine learning, neuroimaging, genectics, and gragh-based network analysis in my research. I am also collaborating on large neuroimaging datasets, like [ENIGMA](https://enigma.ini.usc.edu/), [ABCD](https://abcdstudy.org/) and ZIB. </span><br>
 
-<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 0.7;">**Research Keywords: Precision Psychiatry, Childhood Adversity, Stress, Trauma, Women's mental health, Computational Neuroscience, Developmental Psychopathology, Gene and Environment Interplay, Neuroimaging, Network Neuroscience, Machine Learning**</span><br>
+<span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 0.7;">**Research Keywords: Precision Psychiatry, Childhood Adversity, Stress, Trauma, Women's Mental Health, Computational Neuroscience, Developmental Psychopathology, Gene and Environment Interplay, Neuroimaging, Network Neuroscience, Machine Learning**</span><br>
 
 <span style="font-size: 14px; font-family: 'Arial', sans-serif; line-height: 1.0;">Beyond my academic pursuits, I am deeply committed to **addressing gender inequality and advocating for the rights of children and women**. In the future, I aspire to conduct research in these areas and establish a nonprofit organization focused on exploring the social, psychological, and structural factors contributing to health disparities. My goal is to identify effective strategies to promote health equity and overall well-being.</span><br>
 
