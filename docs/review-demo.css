@@ -1,0 +1,327 @@
+/* Local review round: blue neuroscience profile and justified body copy. */
+/* One base size for all body text, including unwrapped text and metadata.
+   Heading, navigation and artwork sizing continue to use their own rules. */
+body { --body-copy-size: 14.5px; font-size: var(--body-copy-size); }
+body * { font-size: var(--body-copy-size) !important; }
+body main .paper-meta,
+body main .grants h4,
+body main .grants h4 * {
+  font-size: var(--body-copy-size) !important;
+}
+
+/* Compact publication spacing within Research only. */
+body main.research-restored .publications li {
+  padding: 12px 0;
+  margin: 0;
+}
+body main.research-restored .publications .citation,
+body main.research-restored .publications .citation p {
+  margin: 0;
+}
+body main.research-restored .publications details { margin-top: 6px; }
+body main.research-restored .publications details > p {
+  margin-top: 8px;
+  padding: 8px 14px;
+}
+body main.research-restored .publications { margin-bottom: 16px; }
+
+/* Body copy size across pages; headings and navigation retain their sizes. */
+body main p,
+body main p *,
+body main li,
+body main li > a,
+body main li > span,
+body main .citation,
+body main .citation *,
+body main .news-entry > div,
+body main .news-entry > div > a,
+body main .news-entry > div > span,
+body main td,
+body main td *,
+body main blockquote,
+body main details > summary {
+  font-size: 14.5px !important;
+}
+
+body .research-keywords a,
+body .research-keywords a .keyword-arrow {
+  font-weight: 700 !important;
+}
+
+/* Keep the final line naturally spaced while justifying full text lines. */
+body main p,
+body main .citation,
+body main .news-entry > div {
+  text-align: justify;
+  text-align-last: left;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+body main.about-page .neuroscience-profile {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  grid-template-columns: 190px minmax(230px, .9fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 30px;
+  min-height: 340px;
+  padding: 38px;
+  margin-bottom: 42px;
+  border: 1px solid #a9d2dc;
+  border-radius: 8px;
+  color: #fff;
+  background-color: #70bdd1;
+  background-image: url('profile-neuroscience-network.png');
+  background-position: center;
+  background-size: cover;
+  box-shadow: 0 12px 32px rgba(8, 34, 55, .11);
+}
+
+.neuroscience-profile > img {
+  display: block;
+  width: 190px;
+  height: 230px;
+  object-fit: cover;
+  border: 3px solid rgba(231, 245, 255, .8);
+  border-radius: 5px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .28);
+}
+
+.neuroscience-profile .profile-details {
+  min-width: 0;
+  padding: 20px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  text-shadow: 0 1px 3px rgba(0, 30, 55, .8);
+}
+
+body .neuroscience-profile .profile-details h1 {
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+body .neuroscience-profile .profile-details p,
+body .neuroscience-profile .profile-details .position {
+  color: #fff;
+  text-align: left;
+}
+
+.neuroscience-profile .contact-links {
+  gap: 12px 20px;
+  flex-wrap: wrap;
+}
+
+.neuroscience-profile .contact-links a {
+  color: #fff;
+  border-color: #d98327;
+}
+
+.neuroscience-profile .contact-links a:hover {
+  color: #ffcf91;
+}
+
+body .neuroscience-profile .profile-collaboration {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  text-shadow: 0 1px 3px rgba(0, 30, 55, .8);
+}
+
+body .neuroscience-profile .profile-collaboration h2 a {
+  color: #ffcf91;
+}
+
+body .neuroscience-profile .profile-collaboration p {
+  color: #e2f4d9;
+}
+
+body .neuroscience-profile .profile-collaboration h2 {
+  margin-bottom: 15px;
+}
+
+body .about-content#bio p,
+body .about-content#bio p * {
+  font-weight: 300 !important;
+}
+
+.site-meta {
+  justify-content: flex-end;
+}
+
+@media (max-width: 1050px) {
+  body main.about-page .neuroscience-profile {
+    grid-template-columns: 170px minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+    background-position: 55% center;
+  }
+  .neuroscience-profile > img {
+    width: 170px;
+    height: 205px;
+  }
+  body .neuroscience-profile .profile-collaboration {
+    grid-column: 1 / -1;
+    padding: 20px 24px;
+  }
+}
+
+@media (max-width: 580px) {
+  body main.about-page .neuroscience-profile {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px;
+    background-position: 70% center;
+  }
+  .neuroscience-profile > img {
+    width: 160px;
+    height: 194px;
+  }
+  .neuroscience-profile .profile-details {
+    padding: 20px;
+  }
+  body .neuroscience-profile .profile-collaboration {
+    grid-column: auto;
+    padding: 20px;
+  }
+}
+
+/* Compact navigation and profile: keep the biography visible sooner. */
+body header.site-sidebar {
+  min-height: 46px;
+  padding: 9px 32px 3px;
+  align-items: flex-end;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 32px;
+}
+body header.site-sidebar .brand { padding-bottom: 5px; }
+body header.site-sidebar .brand,
+body header.site-sidebar nav,
+body header.site-sidebar nav a {
+  line-height: 24px !important;
+}
+body header.site-sidebar nav {
+  min-width: 0;
+  flex-wrap: nowrap;
+  gap: 28px;
+  overflow-x: auto;
+}
+body header.site-sidebar nav a {
+  padding: 3px 0;
+  white-space: nowrap;
+}
+html { scroll-padding-top: 64px; }
+body main.about-page > .container { padding-top: 18px; }
+body main.about-page .neuroscience-profile {
+  grid-template-columns: 120px minmax(210px, .85fr) minmax(0, 1.35fr);
+  gap: 26px;
+  min-height: 220px;
+  padding: 22px 28px;
+  margin-bottom: 20px;
+  color: #173c4c;
+  background-image:
+    linear-gradient(90deg,
+      rgba(250,249,245,.08) 0%,
+      rgba(250,249,245,.28) 12%,
+      rgba(250,249,245,.55) 23%,
+      rgba(250,249,245,.73) 36%,
+      rgba(250,249,245,.79) 48%,
+      rgba(250,249,245,.77) 61%,
+      rgba(250,249,245,.71) 74%,
+      rgba(250,249,245,.61) 88%,
+      rgba(250,249,245,.48) 100%),
+    url('profile-neuroscience-network.png');
+}
+body .neuroscience-profile > img {
+  width: 120px;
+  height: 150px;
+  object-position: center 25%;
+}
+body .neuroscience-profile .profile-details,
+body .neuroscience-profile .profile-collaboration {
+  position: relative;
+  isolation: isolate;
+  padding: 0;
+  text-shadow: none;
+  background: transparent;
+}
+/* One continuous tonal transition avoids separate halos behind text blocks. */
+body .neuroscience-profile .profile-collaboration { align-self: center; }
+body .neuroscience-profile .profile-details h1 {
+  font-size: 22px !important;
+  line-height: 1.25 !important;
+  margin-bottom: 8px;
+  color: #173c4c;
+}
+body .neuroscience-profile .profile-details p,
+body .neuroscience-profile .profile-details .position {
+  font-size: 14.5px !important;
+  line-height: 1.6 !important;
+  color: #173c4c;
+  margin-bottom: 7px;
+}
+body .neuroscience-profile .contact-links {
+  gap: 8px 14px;
+  margin-top: 10px;
+}
+body .neuroscience-profile .contact-links a {
+  font-size: 14.5px !important;
+  color: #145771;
+}
+body .neuroscience-profile .profile-collaboration h2 {
+  margin-bottom: 8px;
+}
+body .neuroscience-profile .profile-collaboration h2 a {
+  font-size: 19px !important;
+  line-height: 1.4 !important;
+  color: #9b4e14;
+}
+body .neuroscience-profile .profile-collaboration p {
+  color: #244e2c;
+}
+body .about-content#bio > h1 { margin-bottom: 12px; }
+body .about-content#bio .ecnp-link { color: #1769aa; }
+@media (max-width: 900px) {
+  body header.site-sidebar { gap: 22px; padding-inline: 20px; }
+  body main.about-page .neuroscience-profile {
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 16px 22px;
+    padding: 20px;
+  }
+  body .neuroscience-profile > img { width: 110px; height: 138px; }
+  body .neuroscience-profile .profile-collaboration { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  body main.about-page .neuroscience-profile {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+  }
+  body .neuroscience-profile > img { width: 88px; height: 110px; }
+  body .neuroscience-profile .profile-details h1 { font-size: 20px !important; }
+}
+
+/* Preserve tighter selected-research spacing with the original font sizes. */
+body main.about-page .selected-paper { padding: 14px 0; }
+body main.about-page .selected-paper h3 {
+  margin: 5px 0 8px;
+  line-height: 1.35 !important;
+}
+body main.about-page .selected-paper h3 a { line-height: inherit !important; }
+body main.about-page .selected-paper p {
+  line-height: 1.55 !important;
+  margin-bottom: 0;
+}
+body main.about-page .selected-research > h2 { margin-bottom: 12px; }
+
