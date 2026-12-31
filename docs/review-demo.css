@@ -1,4 +1,11 @@
 /* Local review round: blue neuroscience profile and justified body copy. */
+#visitor-map {
+  width: 100%;
+  max-width: 700px;
+  margin: 24px auto;
+  min-height: 220px;
+}
+#visitor-map-status { color: #52616a; }
 /* One base size for all body text, including unwrapped text and metadata.
    Heading, navigation and artwork sizing continue to use their own rules. */
 body { --body-copy-size: 14.5px; font-size: var(--body-copy-size); }
